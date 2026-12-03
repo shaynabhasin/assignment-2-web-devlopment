@@ -1,1 +1,1 @@
-# assignment-2-web-devlopment
+# assignment-2-web-development
